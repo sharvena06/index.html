@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #333;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav {
+            background: #555;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+        }
+
+        button {
+            background: #333;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: green;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Sharvena's Portfolio</h1>
+    <p>Web Developer | Student | Learner</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="container">
+
+    <section id="about" class="card">
+        <h2>About Me</h2>
+        <p>Hello! I'm Sharvena, a passionate student learning web development and AI. I enjoy creating simple and creative projects.</p>
+    </section>
+
+    <section id="skills" class="card">
+        <h2>Skills</h2>
+        <ul>
+            <li>HTML & CSS</li>
+            <li>Python Programming</li>
+            <li>Machine Learning Basics</li>
+            <li>Communication Skills</li>
+        </ul>
+    </section>
+
+    <section id="projects" class="card">
+        <h2>Projects</h2>
+        <p>Click the button to see a project idea!</p>
+        <button onclick="showProject()">Show Project</button>
+        <p id="projectOutput"></p>
+    </section>
+
+    <section id="contact" class="card">
+        <h2>Contact</h2>
+        <p>Email: sharvena@example.com</p>
+        <p>Phone: +91 9876543210</p>
+    </section>
+
+</div>
+
+<footer>
+    <p>© 2026 Sharvena | All Rights Reserved</p>
+</footer>
+
+<script>
+    function showProject() {
+        document.getElementById("projectOutput").innerHTML =
+            "Project: Student Management System using Python!";
+    }
+</script>
+
+</body>
+</html>
